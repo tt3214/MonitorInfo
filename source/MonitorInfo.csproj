@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>MonitorInfo</AssemblyName>
+    <RootNamespace>MonitorInfo</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>Monitor Information</Product>
+    <Description>Shows each connected display: name, maker, size, resolution, refresh rate and scaling.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Management" />
+  </ItemGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Monitor Information">
+  <rect width="256" height="256" rx="56" fill="#1D4ED8"/>
+  <rect x="44" y="60" width="168" height="104" rx="14" fill="none" stroke="#FFFFFF" stroke-width="16"/>
+  <path d="M96 204h64M128 164v40" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+  <rect x="76" y="88" width="104" height="48" rx="6" fill="#FFFFFF" fill-opacity="0.35"/>
+</svg>
